@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-<strong>AI Engineer &amp; Data Scientist</strong> building end-to-end Deep Learning, LLM, and Vision-Language systems: from quantising VLMs for edge deployment to architecting autonomous multi-agent pipelines, time-series quantile forecasting, and production RAG systems.
+<strong>AI Engineer &amp; Data Scientist</strong> building end-to-end Deep Learning, LLM, and Vision-Language systems: from quantising VLMs for edge deployment to architecting autonomous multi-agent pipelines, time-series quantile forecasting, and RAG systems.
 </p>
 
 <!-- Quick Contact & Resume Links -->
