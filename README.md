@@ -21,7 +21,7 @@
 <h2>👨‍💻 What I'm Up To</h2>
 
 <ul>
-<li>💼 <strong>Current Role:</strong> AI Engineer at <strong>MehtAI Labs</strong> <em>(Sept 2026 - Present)</em></li>
+<li>💼 <strong>Current Role:</strong> AI Trainee at <strong>MehtAI Labs</strong> <em>(Sept 2026 - Present)</em></li>
 <li>🎓 <strong>Education:</strong> Incoming <strong>Master of Data Science</strong> at <strong>RMIT University, Melbourne</strong> <em>(Semester 1, commencing March 2027)</em> | <strong>B.Tech. CSE</strong> Graduate, <strong>Nirma University</strong> <em>(2022 - 2026)</em></li>
 <li>🛠️ <strong>Building:</strong> Actively expanding <strong><a href="https://github.com/rudyxx007/TenderSync">TenderSync</a></strong> with new features and capabilities, while building <strong><a href="https://github.com/rudyxx007/NumeraRush.git">NumeraRush</a></strong> alongside it</li>
 <li>🏢 <strong>Past Experience:</strong> Data Science Intern at <strong>Jio Platforms Limited (Reliance)</strong> <em>(Jan - Jul 2026)</em> | Summer Research Intern at <strong>Anand Agricultural University</strong> <em>(May - Jun 2025)</em></li>
